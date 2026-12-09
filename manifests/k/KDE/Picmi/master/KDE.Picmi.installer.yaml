@@ -6,18 +6,18 @@ PackageVersion: master
 InstallerType: nullsoft
 UpgradeBehavior: install
 ProductCode: picmi
-ReleaseDate: 2026-11-25
+ReleaseDate: 2026-12-03
 Installers:
 - Architecture: x64
   Scope: user
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/picmi/master/windows/picmi-master-931-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: B8B17BDA9E1799A9C9A0CB6E3EB28B3934985E841F03E78E78B466ABAF257011
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/picmi/master/windows/picmi-master-945-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: 78FC994D3698029F35F3A4745647E57EA690901921438AF0F07B0C326A5F43B1
   InstallerSwitches:
     Custom: /CurrentUser
 - Architecture: x64
   Scope: machine
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/picmi/master/windows/picmi-master-931-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: B8B17BDA9E1799A9C9A0CB6E3EB28B3934985E841F03E78E78B466ABAF257011
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/picmi/master/windows/picmi-master-945-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: 78FC994D3698029F35F3A4745647E57EA690901921438AF0F07B0C326A5F43B1
   InstallerSwitches:
     Custom: /AllUsers
 ManifestType: installer

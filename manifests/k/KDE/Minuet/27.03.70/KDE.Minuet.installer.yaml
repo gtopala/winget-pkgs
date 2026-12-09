@@ -6,18 +6,18 @@ PackageVersion: 27.03.70
 InstallerType: nullsoft
 UpgradeBehavior: install
 ProductCode: minuet
-ReleaseDate: 2026-11-21
+ReleaseDate: 2026-12-03
 Installers:
 - Architecture: x64
   Scope: user
-  InstallerUrl: https://cdn.kde.org/ci-builds/education/minuet/master/windows/minuet-master-1407-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 704623C97E894C414BCED489DCF6C83A827179A57314A0456885727AFF2382BE
+  InstallerUrl: https://cdn.kde.org/ci-builds/education/minuet/master/windows/minuet-master-1432-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: E8E5FFA24A94AFCC29B8B50FFB16B99D8F2FD1937ED2F0C33BA8A716F2E17D2B
   InstallerSwitches:
     Custom: /CurrentUser
 - Architecture: x64
   Scope: machine
-  InstallerUrl: https://cdn.kde.org/ci-builds/education/minuet/master/windows/minuet-master-1407-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 704623C97E894C414BCED489DCF6C83A827179A57314A0456885727AFF2382BE
+  InstallerUrl: https://cdn.kde.org/ci-builds/education/minuet/master/windows/minuet-master-1432-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: E8E5FFA24A94AFCC29B8B50FFB16B99D8F2FD1937ED2F0C33BA8A716F2E17D2B
   InstallerSwitches:
     Custom: /AllUsers
 ManifestType: installer

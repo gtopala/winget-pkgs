@@ -3,7 +3,7 @@
 
 PackageIdentifier: Citrix.Workspace
 PackageVersion: 26.10.0.31
-InstallerType: portable
+InstallerType: exe
 Scope: machine
 InstallModes:
 - interactive
@@ -49,7 +49,7 @@ ExpectedReturnCodes:
   ReturnResponse: rebootRequiredToFinish
 - InstallerReturnCode: 40017
   ReturnResponse: cancelledByUser
-UpgradeBehavior: uninstallPrevious
+UpgradeBehavior: install
 Protocols:
 - receiver
 FileExtensions:
