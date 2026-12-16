@@ -8,13 +8,13 @@ Scope: machine
 Protocols:
 - http
 - https
-ProductCode: '{EB845A3E-CB54-45B1-ACB1-D2CF21A396B1}'
-ReleaseDate: 2026-12-08
+ProductCode: '{A373C14D-894E-4C66-BDEC-62F9AD10E070}'
+ReleaseDate: 2026-12-16
 AppsAndFeaturesEntries:
 - DisplayName: ServoShell
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/servo/servo-nightly-builds/releases/download/2026-12-08/servo-x86_64-windows-msvc.exe
-  InstallerSha256: 73FB8EEBC7792CC07D7CF77C988B000B9A8DBE627E0E88A9C138093EDE9B11A5
+  InstallerUrl: https://github.com/servo/servo-nightly-builds/releases/download/2026-12-15/servo-x86_64-windows-msvc.exe
+  InstallerSha256: 0DEED9A859C00AC59E688EFD90447A07A7106BB9C51448D286629D728ED35D4B
 ManifestType: installer
 ManifestVersion: 1.28.0
