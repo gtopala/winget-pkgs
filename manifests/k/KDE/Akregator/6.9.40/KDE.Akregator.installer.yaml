@@ -1,0 +1,24 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.Akregator
+PackageVersion: 6.9.40
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: akregator
+ReleaseDate: 2026-12-27
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://cdn.kde.org/ci-builds/pim/akregator/master/windows/akregator-master-3091-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: 2ACA36A88B4A535F5FD5495BB8A8EF4C0E269436AECD23950923A0F938A3DDCA
+  InstallerSwitches:
+    Custom: /CurrentUser
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://cdn.kde.org/ci-builds/pim/akregator/master/windows/akregator-master-3091-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: 2ACA36A88B4A535F5FD5495BB8A8EF4C0E269436AECD23950923A0F938A3DDCA
+  InstallerSwitches:
+    Custom: /AllUsers
+ManifestType: installer
+ManifestVersion: 1.28.0
